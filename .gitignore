@@ -1,0 +1,8 @@
+node_modules/
+sessions/
+tmp/
+cache.json
+owner.json
+member.json
+users.json
+settings.json

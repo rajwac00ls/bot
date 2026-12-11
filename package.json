@@ -1,0 +1,24 @@
+{
+  "name": "wa-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp dengan @whiskeysockets/baileys",
+  "main": "bot.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bot.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.0",
+    "libphonenumber-js": "^1.13.18",
+    "pino": "^8.0.0",
+    "sharp": "^0.35.6",
+    "youtube-dl-exec": "^3.1.20"
+  },
+  "allowScripts": {
+    "youtube-dl-exec@3.1.20": true
+  }
+}
